@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+MAITRI Frontend/node_modules/
+MAITRI Backend/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+MAITRI Backend/.env
+
+# Build outputs
+dist/
+build/
+MAITRI Frontend/dist/
+MAITRI Frontend/build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temp files
+*.tmp
+.cache/
+.temp/
+
+# Database
+*.sqlite
+*.db
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml

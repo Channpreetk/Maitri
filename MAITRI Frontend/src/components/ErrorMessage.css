@@ -1,0 +1,193 @@
+/* Error Message Component Styles */
+.error-message-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.error-message {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  width: 90%;
+  margin: 20px;
+  overflow: hidden;
+  animation: slideIn 0.3s ease-out;
+}
+
+.error-message-header {
+  display: flex;
+  align-items: center;
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  position: relative;
+}
+
+.error-message-icon {
+  font-size: 24px;
+  margin-right: 12px;
+}
+
+.error-message-title {
+  font-size: 18px;
+  font-weight: 600;
+  flex-grow: 1;
+  color: #333;
+}
+
+.error-message-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #999;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.error-message-close-btn:hover {
+  background-color: #f5f5f5;
+  color: #666;
+}
+
+.error-message-content {
+  padding: 16px 24px;
+}
+
+.error-message-content p {
+  margin: 0 0 12px 0;
+  line-height: 1.5;
+  color: #555;
+}
+
+.error-message-content p:last-child {
+  margin-bottom: 0;
+}
+
+.error-message-logout-note {
+  font-size: 14px;
+  color: #666;
+  font-style: italic;
+}
+
+.error-message-footer {
+  padding: 16px 24px 20px;
+  text-align: right;
+  border-top: 1px solid #f0f0f0;
+}
+
+.error-message-ok-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 80px;
+}
+
+.error-message-ok-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* Different types of messages */
+.error-message-error .error-message-header {
+  border-left: 4px solid #e74c3c;
+}
+
+.error-message-success .error-message-header {
+  border-left: 4px solid #27ae60;
+}
+
+.error-message-success .error-message-ok-btn {
+  background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+}
+
+.error-message-warning .error-message-header {
+  border-left: 4px solid #f39c12;
+}
+
+.error-message-warning .error-message-ok-btn {
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+}
+
+.error-message-info .error-message-header {
+  border-left: 4px solid #3498db;
+}
+
+.error-message-info .error-message-ok-btn {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+}
+
+.error-message-token-expired .error-message-header {
+  border-left: 4px solid #9b59b6;
+}
+
+.error-message-token-expired .error-message-ok-btn {
+  background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .error-message {
+    margin: 10px;
+    width: calc(100% - 20px);
+  }
+  
+  .error-message-header,
+  .error-message-content,
+  .error-message-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  
+  .error-message-title {
+    font-size: 16px;
+  }
+  
+  .error-message-close-btn {
+    top: 12px;
+    right: 12px;
+  }
+}
