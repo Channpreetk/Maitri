@@ -8,7 +8,11 @@ const PORT = process.env.PORT || 8080;
 
 // Middleware
 app.use(cors({
-  origin: ['http://localhost:5173', 'http://127.0.0.1:5173'], // Fixed frontend port
+  origin: [
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+    'https://maitri-ruby.vercel.app'
+  ],
   credentials: true
 }));
 app.use(express.json());

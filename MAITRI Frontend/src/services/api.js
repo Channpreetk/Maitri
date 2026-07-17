@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost:8080/api/auth';
+const API_BASE_URL = 'https://maitri-backend-hsan.onrender.com/api/auth';
 
 class ApiService {
   constructor() {
